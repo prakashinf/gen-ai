@@ -1,0 +1,15 @@
+{
+  "company": "Zentara Motors Ltd",
+  "period": "Q2 FY27 (July-September)",
+  "tone": "mixed",
+  "tone_reason": "Profit and revenue rose, but operating margin fell.",
+  "key_numbers": [
+    {"name": "Net profit", "value": 386, "unit": "Rs crore"},
+    {"name": "Net profit a year ago", "value": 327, "unit": "Rs crore"},
+    {"name": "Revenue", "value": 4820, "unit": "Rs crore"},
+    {"name": "Revenue a year ago", "value": 4304, "unit": "Rs crore"},
+    {"name": "Operating margin", "value": 11.2, "unit": "percent"},
+    {"name": "Operating margin a year ago", "value": 12.6, "unit": "percent"}
+  ],
+  "dividend_per_share": null
+}
